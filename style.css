@@ -1,0 +1,94 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.game{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0px;
+}
+table{
+    border: 8px solid brown;
+    border-spacing: 0px;
+
+}
+.black{
+    background-color: rgb(245, 165, 84);
+    height: 80px;
+    width: 80px;
+    margin: auto;
+    font-size: 50px;
+    text-align: center;
+}
+
+.white{
+    background-color: rgb(249, 214, 176);
+    height: 80px;
+    width: 80px;
+    margin: auto;
+    font-size: 50px;
+    text-align: center;
+}
+.reset-btn{
+    height: 40px;
+    width: 100px;
+    color: black;
+    font-weight: bold;
+    background-color: black;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.fa-rotate-right{
+    height: 40px;
+    width: 80px;
+    color: black;
+    font-weight: bold;
+    background-color: black;
+    color: white;
+    border-radius: 10px;
+    display: flex;
+   align-items: center;
+   justify-content: center;
+   cursor: pointer;
+}
+.fa-rotate-left{
+    height: 40px;
+    width: 80px;
+    color: black;
+    font-weight: bold;
+    background-color: black;
+    color: white;
+    border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+.container{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 10px;
+    margin-top: 40px;
+    margin-right: 180px;
+    margin-left: 150px;
+}
+.side-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column-reverse;
+   
+}
+.middle{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin-bottom:40px;
+}
+
